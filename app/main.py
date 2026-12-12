@@ -76,7 +76,7 @@ async def forecast(lat: float = Query(ge=-90, le=90), lon: float = Query(ge=-180
 @app.get("/api/summary")
 async def get_summary(lat: float = Query(ge=-90, le=90), lon: float = Query(ge=-180, le=180),
                       name: str = Query("Your location", max_length=100), units: Units = "metric"):
-    key = (round(lat, 2), round(lon, 2), units, name)
+    key = (round(lat, 2), round(lon, 2), units)
     hit = _summaries.get(key)
     if hit and time.time() - hit[0] < SUMMARY_TTL:
         return hit[1]

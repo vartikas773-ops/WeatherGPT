@@ -23,7 +23,6 @@ def _facts(f: dict) -> str:
     u, c = f["units"]["temp"], f["current"]
     nxt = f["hourly"][:12]
     lines = [
-        f"Location: {f['location']['name']}",
         f"Now: {c['temp']}{u} (feels {c['feels']}{u}), {c['label']}, "
         f"humidity {c['humidity']}%, wind {c['wind']} {f['units']['wind']}",
         "Next 12 hours (temp, rain chance): "
