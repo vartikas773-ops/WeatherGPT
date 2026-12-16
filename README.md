@@ -1,8 +1,10 @@
 # WeatherGPT (Python edition)
 
-A Python re-build of [MartsTech/WeatherGPT](https://github.com/MartsTech/WeatherGPT):
+A Python re-build of WeatherGPT:
 location-based forecast from Open-Meteo, a Groq-written summary, and a Chart.js
 visualisation. Angular + Django became FastAPI + a single HTML page.
+
+##Live demo: https://weather-gpt-peach-delta.vercel.app/
 
 ## Run locally
 
@@ -15,12 +17,6 @@ uvicorn app.main:app --reload
 ```
 
 Open http://localhost:8000
-
-## Notes
-- Open-Meteo needs no API key.
-- Summaries use Groq. Put `GROQ_API_KEY` in `.env` (free key: https://console.groq.com/keys).
-  No key? You get a built-in basic summary. Change the model with `GROQ_MODEL`.
-- Forecasts are cached in memory for 10 minutes.
 
 ## Layout
 ```
